@@ -1,0 +1,1 @@
+This is a test folder for learning purposes and this my dear friends is a readme for said testing folder
